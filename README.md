@@ -1,31 +1,29 @@
 # RetroUSB for Windows x64
 
-**Standalone updater preview for the desktop Build 2 layout.** There is no public player release yet. This tool checks for software updates. It cannot install a new library or convert an older player.
+Use the updater supplied with your compatible RetroUSB drive. Release files may appear on GitHub before an update is offered. **Wait for the updater to offer an update.** Never extract a release archive over your drive or install individual component files by hand.
 
 ## Check for updates
 
 1. Save your game, exit the emulator and close RetroUSB.
-2. Open **Update.exe** beside the **USB-Ready** folder. If you need a copy, [download Update.exe](https://github.com/dagarxji/retro-usb-updates/raw/main/Update.exe). Keep it outside USB-Ready.
-3. If a newer compatible build is offered, choose **Yes**. Leave the drive connected until the completion message appears.
-4. Open **USB-Ready** and start **PLAY.exe**.
+2. On a Build 2 drive, open **Update.exe** beside the **USB-Ready** folder. Leave the drive connected. If there is no update available, you can keep playing.
+3. If you are offered Build 3, choose **Yes** and wait for the completion message. Close that message.
+4. Double-click **Play Windows.exe** next to **Update.exe**. Use this launcher every time, even if the older updater mentions the USB-Ready folder. If Build 4 is available for your drive, setup can install it automatically before the library opens. Keep the drive connected throughout setup.
 
-You can always play offline. No GitHub account or Git installation is required for the public channel. Build 2's Settings menu still checks the private channel. Use the separate tool for this public channel. Only use it on the desktop layout with USB-Ready alongside Update.exe. Other launcher variants and installations with PLAY.exe at the root of the drive are unsupported.
+You can play offline. Public updates require no GitHub account or Git installation. Build 2's Settings menu checks a separate channel. These instructions apply to compatible Windows gift drives with both root programs and a USB-Ready folder. Contact the drive owner if your layout differs.
 
-The preview executable has no Windows publisher signature. Obtain it from the drive owner or verify its SHA-256 against a copy from the owner. Follow Windows security warnings.
+The original updater has no Windows publisher signature. The updater checks package signatures separately. Obtain it from the drive owner or verify its SHA-256 against a copy from the owner. Follow Windows security warnings.
 
 ## If something goes wrong
 
 Close RetroUSB and reopen Update.exe. If it detects an interrupted replacement, choose recovery. Keep backup folders until you know the player works. If you see an error, contact the drive owner. Do not erase or reformat the drive. Back up personal files separately.
 
-For an offline release the owner can provide an **Offline update** folder beside Update.exe with the public signed stable.json and Player.zip. Move that folder away once finished to return to online checks.
+For an offline update, use the complete **Offline update** folder supplied by the drive owner. Keep it beside Update.exe until the player opens. Keep **RetroUSB-Application** intact. It contains recovery copies, including the Backups folder. An older updater may leave a backup beside USB-Ready until the next successful launch.
 
 ## Scope and privacy
 
-Checks contact GitHub for a fixed public notice and, after confirmation, a versioned package. The updater sends no game list, profile, save, or device identifier. Standard web request metadata such as the IP address is visible to the host.
+Online update checks contact GitHub for signed notices and required software files. The updater sends no game list, profile, save, or device identifier. The host can see standard request metadata such as the IP address.
 
-The updater verifies the installed signed inventory and four player components. It stages their replacements and verification records on the same volume. Only PLAY.exe, Runtime/Lounge.exe, Runtime/_internal/Main.qml, Runtime/_internal/base_library.zip and the three Setup verification records are managed. The full inventory stays on the drive. Incompatible layouts or inventory changes require a separately reviewed migration.
-
-File checks and interrupted replacement recovery do not test whether a new game or launcher works. Keep previous backups. This preview has been tested with simulated releases. A physical USB pilot is still needed before broad distribution.
+The original updater checks the signed inventory and replaces managed player files and verification records. The transition to Build 4 also updates Play Windows.exe and Update.exe. The full inventory stays on the drive. Incompatible layouts or modified files can stop the update. Keep your own independent backup of personal data.
 
 ## Maintainers
 
