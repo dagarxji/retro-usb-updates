@@ -1,24 +1,30 @@
-# RetroUSB • Build 6
+# RetroUSB • Build 7
 
 **Use the launcher on your drive.** The files under GitHub Releases are signed update components for the updater. Wait for your drive to offer the update. Keep the drive connected until the player has closed and the update has finished.
 
-## Get Build 6 on Windows x64
+## Get Build 7 on Windows x64
 
 1. Save your game, exit the emulator and close RetroUSB.
 2. **Coming from Build 2?** Open **Update.exe** beside **USB-Ready**. Accept Build 3 when offered, wait for completion and close the message. If you already have Build 3 or later, continue below.
 3. Double-click **Play Windows.exe** at the top of the drive. Build 3 installs Build 4 before opening the library when the update is available.
-4. Builds 4 and 5 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. Build 4 gets Build 5 first, then Build 5 gets Build 6.
+4. Builds 4, 5 and 6 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. The sequence is 4 → 5 → 6 → 7. Build 6 shows a notice when Build 7 is ready.
 5. Check **Settings → Updates** for the installed build. If the download was still running when you closed the library, open it again when online. You can also choose **Check for updates**.
 
-No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 6.
+No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 7.
 
-## What's new in Build 6 for Windows
+## Windowed mode for Windows
+
+Open **Graphics & gameplay** to set **Game selection** and **Emulator** independently. You can browse in a resizable window and launch games fullscreen, or keep both in windows.
+
+- **Game selection** changes immediately for the current profile.
+- **Emulator** takes effect on the next launch. Choose **All consoles** for the default, or select one console to override it. Choose **Use global** to inherit the default again.
+- **Edit controls** can show a still image of the paused game behind the editor. Hold both stick buttons during Quick Play, choose **Edit controls**, then go back and select **Resume**. The image stays in memory until you resume or exit. Some video drivers may show a dark background instead.
+
+## More Windows features
 
 - **Use the stick and the D-pad together.** Select a game, open **Edit controls → Stick as D-pad**, choose the left or right stick and save with **S** or the controller Menu button. The D-pad stays active. Choose Off to restore analog movement.
 - **Try five CRT filters.** In a game, press **F1** or Start + Select. Open **Shaders**, enable **Video Shaders** and choose **Load Preset**. Use Save Game Preset or Save Core Preset to keep your choice. The filters are optional and require a compatible video driver.
 - **Change any cover.** Choose **Find artwork → Search online** and pick an edition. Repeat to change it again. RetroUSB saves the selected image for offline use and leaves original artwork intact.
-- **See update status.** Build 5 installs Build 6 silently. Build 6 shows release notes on first use and adds download-ready notices and an installation window for future updates. Revisit the notes in **Settings → Updates → What's new**.
-
 ## Make the library yours
 
 Open RetroUSB once, then close the player before changing files. Leave the original `USB-Ready/Games` folder intact.
