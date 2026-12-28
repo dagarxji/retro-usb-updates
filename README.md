@@ -1,20 +1,27 @@
-# RetroUSB • Build 5
+# RetroUSB • Build 6
 
 **Use the launcher on your drive.** The files under GitHub Releases are signed update components for the updater. Wait for your drive to offer the update. Keep the drive connected until the player has closed and the update has finished.
 
-## Get Build 5 on Windows x64
+## Get Build 6 on Windows x64
 
 1. Save your game, exit the emulator and close RetroUSB.
 2. **Coming from Build 2?** Open **Update.exe** beside **USB-Ready**. Accept Build 3 when offered, wait for completion and close the message. If you already have Build 3 or later, continue below.
 3. Double-click **Play Windows.exe** at the top of the drive. Build 3 installs Build 4 before opening the library when the update is available.
-4. Build 4 checks for Build 5 in the background. Let it finish downloading, then close RetroUSB normally so it can install. Reopen **Play Windows.exe**. You can also use **Settings → Updates → Check GitHub** and choose **Update and close** when offered.
-5. Check **Settings → Updates** for the build number. If it still says Build 4, check again when online. You can keep playing offline.
+4. Builds 4 and 5 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. Build 4 gets Build 5 first, then Build 5 gets Build 6.
+5. Check **Settings → Updates** for the installed build. If the download was still running when you closed the library, open it again when online. You can also choose **Check for updates**.
 
-You do not need Git or a GitHub account. Use **Play Windows.exe** even if an older message mentions PLAY.exe inside USB-Ready. The update also refreshes the Mac and Linux launchers on the same drive. After updating on Windows, use **Play Mac.command** or **Play Linux.sh** on the corresponding system.
+No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 6.
+
+## What's new in Build 6 for Windows
+
+- **Use the stick and the D-pad together.** Select a game, open **Edit controls → Stick as D-pad**, choose the left or right stick and save with **S** or the controller Menu button. The D-pad stays active. Choose Off to restore analog movement.
+- **Try five CRT filters.** In a game, press **F1** or Start + Select. Open **Shaders**, enable **Video Shaders** and choose **Load Preset**. Use Save Game Preset or Save Core Preset to keep your choice. The filters are optional and require a compatible video driver.
+- **Change any cover.** Choose **Find artwork → Search online** and pick an edition. Repeat to change it again. RetroUSB saves the selected image for offline use and leaves original artwork intact.
+- **See update status.** Build 5 installs Build 6 silently. Build 6 shows release notes on first use and adds download-ready notices and an installation window for future updates. Revisit the notes in **Settings → Updates → What's new**.
 
 ## Make the library yours
 
-Open Build 5 once, then close the player before changing files. Leave the original `USB-Ready/Games` folder intact.
+Open RetroUSB once, then close the player before changing files. Leave the original `USB-Ready/Games` folder intact.
 
 - **Personal games** go in the matching console folder under **My Games**, beside **USB-Ready**. For example, put a game you have permission to use at `My Games/NES/Orbit.nes`. Give each game a unique filename. Restart the player to see additions alongside the other games.
 - **Optional artwork and details** belong beside the game. For this example, use `Orbit.cover.png`, `Orbit.snap.jpg` and `Orbit.json`. The JSON can contain `{"title":"Orbit Deluxe","genre":"Racing","players":2,"franchise":"Orbit"}`. Keep the game filename stable so the player can find its saves.
@@ -36,6 +43,8 @@ For an offline update, follow the instructions included with the complete packag
 ## Scope and privacy
 
 The updater contacts GitHub for signed notices and software components. The full inventory stays on your drive. The updater sends no game list, profile, save or device identifier. GitHub can see standard request information such as the IP address. Game files and expansion packs are distributed separately from player updates.
+
+Online artwork lookup is optional. It requests a console index from [Libretro Thumbnails](https://github.com/libretro-thumbnails) on GitHub and matches titles locally. GitHub receives the request for the cover you select. Your games and library list stay on your drive.
 
 ## Intro sound credits
 
