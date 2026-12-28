@@ -1,16 +1,27 @@
-# RetroUSB • Build 7
+# RetroUSB • Build 8
 
-**Use the launcher on your drive.** The files under GitHub Releases are signed update components for the updater. Wait for your drive to offer the update. Keep the drive connected until the player has closed and the update has finished.
+## Startup fix for Windows
 
-## Get Build 7 on Windows x64
+Build 8 fixes an “Unexpected file” error that could stop RetroUSB from reopening after an emulator saved its options, including PCSX-ReARMed for PlayStation. Leave your settings and saves in place.
+
+### If Play Windows.exe won't open
+
+1. Close the error message, RetroUSB and any running game. Connect to the internet.
+2. Open **Update.exe** next to **Play Windows.exe** on your drive. Keep the drive connected until the update finishes.
+3. From Build 7, run the updater once. From Build 6, run it twice, waiting for each update to finish. If you don't know the installed build, repeat until the updater reports no newer update.
+4. Open **Play Windows.exe** and check **Settings → Updates** for Build 8.
+
+If the updater reports no update while you still have Build 7, wait a few minutes and try again. If a different file is rejected, keep your saves and report the exact message.
+
+## Get Build 8 on Windows x64
 
 1. Save your game, exit the emulator and close RetroUSB.
 2. **Coming from Build 2?** Open **Update.exe** beside **USB-Ready**. Accept Build 3 when offered, wait for completion and close the message. If you already have Build 3 or later, continue below.
 3. Double-click **Play Windows.exe** at the top of the drive. Build 3 installs Build 4 before opening the library when the update is available.
-4. Builds 4, 5 and 6 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. The sequence is 4 → 5 → 6 → 7. Build 6 shows a notice when Build 7 is ready.
+4. Builds 4 through 7 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. The sequence is 4 → 5 → 6 → 7 → 8. Builds 6 and 7 show a notice when an update is ready.
 5. Check **Settings → Updates** for the installed build. If the download was still running when you closed the library, open it again when online. You can also choose **Check for updates**.
 
-No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 7.
+No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 8.
 
 ## Windowed mode for Windows
 
