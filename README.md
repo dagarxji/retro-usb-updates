@@ -1,4 +1,13 @@
-# RetroUSB • Build 9.3 for Windows
+# RetroUSB • Build 9.4 for Windows
+
+## Keep your recordings and screenshots
+
+RetroUSB 9.4 fixes a startup error that could appear after recording a game or taking a screenshot. Recognized captures can stay in place, including RetroArch recordings that contain WAV audio under an MKV filename.
+
+- Keep MKV, WebM, MP4, AVI and WAV recordings directly in **Windows/recordings**.
+- Keep PNG, JPEG and BMP screenshots in **Windows/screenshots**, **Saves/Screenshots** or your profile’s **Screenshots** folder.
+
+The player checks the folder, filename and file header. Unexpected programs, scripts, shortcuts and installers still block startup. Save locations and state slots work as in 9.3.
 
 ## Find your saves
 
@@ -21,11 +30,11 @@ Profiles and saves are copied once. Progress on the PC and USB stays separate. E
 
 Build 9.2 also repairs two NES controller filenames if a copy lost the initial space and the file still matches the signed original.
 
-## Update to 9.3
+## Update to 9.4
 
-Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Reopen the player and check **Settings → Updates** for **9.3**. Earlier builds may need intermediate updates.
+Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Reopen the player and check **Settings → Updates** for **9.4**. Earlier builds may need intermediate updates.
 
-The updater may display **Build 15**, the internal revision for 9.3. The two .bin files are downloaded automatically. Leave them on GitHub.
+The updater may display **Build 16**, the internal revision for 9.4. The two .bin files are downloaded automatically. Leave them on GitHub.
 
 ## Choose where your games play sound
 
