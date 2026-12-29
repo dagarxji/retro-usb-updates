@@ -1,4 +1,23 @@
-# RetroUSB • Build 9.1 for Windows
+# RetroUSB • Build 9.2 for Windows
+
+## Take your collection to a Windows PC
+
+Open **Play Windows.exe** on your USB and choose **Install on this PC** from the opening menu.
+
+- **Full** copies the built-in library and your selected additions. Once installation finishes, close the USB player and open the installed copy to play without the drive.
+- **Light** installs the player and emulators on your PC. Keep the USB connected for the built-in games and any linked **My Games** and **Expansion Packs** folders.
+
+Choose whether to include personal games, signed expansion packs, downloaded covers, profiles and favorites, saves and screenshots, and controller mappings. The space estimate changes with your selections. Choose a new folder. If any files are skipped, check **Installation report.txt** beside the installed launcher.
+
+Profiles and saves are copied once. Progress on the PC and USB stays separate. Each copy checks for player updates independently.
+
+Build 9.2 also repairs two NES controller filenames if a copy lost the initial space and the file still matches the signed original.
+
+## Update to 9.2
+
+Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Reopen the player and check **Settings → Updates** for **9.2**. Earlier builds may need intermediate updates.
+
+The updater may display **Build 14**, the internal revision for 9.2. The two .bin files are downloaded automatically. Leave them on GitHub.
 
 ## Choose where your games play sound
 
@@ -12,27 +31,21 @@ The game screen now shows the shortcut beside Select and Back, with button icons
 
 For a live audio change, open **Settings → Audio → Output → Device** in RetroArch. Exit normally to save the new device for future launches.
 
-## Update from Build 9
-
-Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Open Play again and check **Settings → Updates** for **9.1**.
-
-The updater may show **Build 12** during download. This is the internal revision for **Build 9.1**. The three .bin files are for the automatic updater. Leave them on GitHub.
-
 ## Automatic startup recovery on Windows
 
 Open **Play Windows.exe** as usual. Starting with Build 9, if the library or menu fails to open, Play checks for a newer signed release. When one is available, it installs the required updates in order and reopens the player automatically. Keep the drive connected until the menu returns.
 
 If no update is available, Play shows the build number, installation folder and original error. Keep your saves in place and report that message. If the launcher itself cannot start, use **Update.exe** beside **Play Windows.exe**.
 
-## Get Build 9.1 on Windows x64
+## Get Build 9.2 on Windows x64
 
 1. Save your game, exit the emulator and close RetroUSB.
 2. **Coming from Build 2?** Open **Update.exe** beside **USB-Ready**. Accept Build 3 when offered, wait for completion and close the message. If you already have Build 3 or later, continue below.
 3. Double-click **Play Windows.exe** at the top of the drive. Build 3 installs Build 4 before opening the library when the update is available.
-4. Builds 4 through 8 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. The sequence is 4 → 5 → 6 → 7 → 8 → 9 → 9.1. Builds 6 through 9 show a notice when an update is ready.
+4. Builds 4 through 8 download one update at a time in the background. Close RetroUSB normally and leave the drive connected while the update installs. Reopen **Play Windows.exe** after each step. The sequence is 4 → 5 → 6 → 7 → 8 → 9 → 9.1 → 9.2. Builds 6 and later show a notice when an update is ready.
 5. Check **Settings → Updates** for the installed build. If the download was still running when you closed the library, open it again when online. You can also choose **Check for updates**.
 
-No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 9.1.
+No GitHub account or Git installation is required. Existing Mac and Linux players are unchanged by Build 9.2.
 
 ## Windowed mode for Windows
 
