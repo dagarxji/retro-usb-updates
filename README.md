@@ -1,4 +1,12 @@
-# RetroUSB • Build 9.2 for Windows
+# RetroUSB • Build 9.3 for Windows
+
+## Find your saves
+
+Start a game from the RetroUSB library. The player checks the main save folder and the emulator subfolder for the selected profile. It checks in-game saves and state slots separately across all 16 systems. New saves normally go into emulator subfolders.
+
+If both locations have competing saves, choose **Yes** for the emulator subfolder or **No** for the main folder. **Cancel** leaves both untouched. The choice applies to this session. RetroUSB keeps both folders in place. On PlayStation, a populated card takes priority over a formatted empty one.
+
+The standalone RetroArch menu uses one folder layout for the session. Launch from the RetroUSB library for automatic matching.
 
 ## Take your collection to a Windows PC
 
@@ -13,11 +21,11 @@ Profiles and saves are copied once. Progress on the PC and USB stays separate. E
 
 Build 9.2 also repairs two NES controller filenames if a copy lost the initial space and the file still matches the signed original.
 
-## Update to 9.2
+## Update to 9.3
 
-Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Reopen the player and check **Settings → Updates** for **9.2**. Earlier builds may need intermediate updates.
+Open **Play Windows.exe** while online. When the update is ready, close RetroUSB normally and keep the drive connected until installation finishes. Reopen the player and check **Settings → Updates** for **9.3**. Earlier builds may need intermediate updates.
 
-The updater may display **Build 14**, the internal revision for 9.2. The two .bin files are downloaded automatically. Leave them on GitHub.
+The updater may display **Build 15**, the internal revision for 9.3. The two .bin files are downloaded automatically. Leave them on GitHub.
 
 ## Choose where your games play sound
 
